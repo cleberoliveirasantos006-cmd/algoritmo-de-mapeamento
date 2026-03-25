@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mapa de Setore</title>
+</head>
+<body>
+    <header>
+        <div class="titulo-rodoviaria">
+            <h1 id="titulo">Fabrica Apex</h1>
+            <h3 id="subtitulo">Mapa dos corredores internos do edificio.</h3>
+        </div>
+    </header>
+    <main>
+        <div class="janela">
+            <img src="mapa.png" alt="mapa">
+            <h2 id="subtitulo">Rotas: </h2>
+            <p id="subtitulo">: 0=A, 1=B, 2=C, 3=D, 4=E, 5=F, 6=G, 7=H, 8=I, 9=J, 10=K, 11=L, 12=M, 13=N</p>
+
+            <input type="number" id="inputPartida" placeholder="De (0-13)">
+            <input type="number" id="inputDestino" placeholder="Para (0-13)">
+    
+            <button id="btnCalcular">Calcular Rota</button>
+
+            <div id="resultado"></div>
+
+            <script src="script.js"></script>
+        </div>
+    </main>   
+</body>
+</html>
